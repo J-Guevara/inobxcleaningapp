@@ -2,7 +2,7 @@
 
 An iOS app that helps people take back control of a messy email inbox. Instead of scrolling and deleting one message at a time, the app scans your inbox, groups the clutter, and lets you clean it up in a few taps.
 
-> **Current status:** planning stage. This repository does not contain app code yet — it holds the plan, the feature spec, and the checklist for getting the app approved by Apple. See [docs/apple-submission-checklist.md](docs/apple-submission-checklist.md) for the full path to the App Store.
+> **Current status:** working MVP scaffold. The repository contains a complete native iOS app (Swift/SwiftUI, Xcode project) implementing connect → scan → bulk clean. To build and run it on a Mac, follow **[docs/SETUP.md](docs/SETUP.md)**. The road to the App Store is in [docs/apple-submission-checklist.md](docs/apple-submission-checklist.md).
 
 ## What the app does
 
